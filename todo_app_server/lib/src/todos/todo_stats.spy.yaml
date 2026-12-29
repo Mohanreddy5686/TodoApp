@@ -1,0 +1,9 @@
+### Cacheable summary statistics for a user's todos.
+class: TodoStats
+fields:
+  total: int
+  completed: int
+  active: int
+  highPriority: int
+  fromCache: bool
+  cacheSource: String

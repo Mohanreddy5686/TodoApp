@@ -1,0 +1,26 @@
+emailIdp:
+  - startOtpLogin:
+  - verifyOtpLoginCode:
+  - finishOtpLogin:
+  - finishOtpRegistration:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+jwtRefresh:
+  - refreshAccessToken:
+greeting:
+  - hello:
+todo:
+  - getTodos:
+  - getStats:
+  - createTodo:
+  - updateTodo:
+  - toggleTodo:
+  - deleteTodo:
+  - clearCompleted:
+  - invalidateCache:

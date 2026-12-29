@@ -1,0 +1,11 @@
+### Cacheable list response returned by the todo endpoint.
+class: TodoListResponse
+fields:
+  ### Todos matching the request filters.
+  todos: List<Todo>
+  ### Whether this response was served from the cache.
+  fromCache: bool
+  ### Timestamp when the cached snapshot was computed.
+  cachedAt: DateTime
+  ### Data source identifier: redis, memory, or database.
+  cacheSource: String

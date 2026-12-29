@@ -1,0 +1,16 @@
+name: _
+publish_to: none
+
+environment:
+  sdk: '^3.12.2'
+
+workspace:
+  - todo_app_client
+  - todo_app_server
+  - todo_app_flutter
+
+dependency_overrides:
+  # postgres 3.9.x decodes SQL arrays as nullable element lists (List<String?>),
+  # breaking serverpod_database 4.2.0's PostgresDatabaseAnalyzer.
+  postgres: '>=3.5.16 <3.9.0'
+

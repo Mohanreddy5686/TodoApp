@@ -1,0 +1,26 @@
+### A user-owned todo item stored in PostgreSQL.
+class: Todo
+table: todo
+fields:
+  ### The authenticated owner's user ID.
+  userId: UuidValue
+  ### Short title describing the task.
+  title: String
+  ### Optional longer notes for the task.
+  description: String?
+  ### Whether the task has been completed.
+  isCompleted: bool, default=false
+  ### Task priority level.
+  priority: TodoPriority, default=medium
+  ### Optional due date in UTC.
+  dueDate: DateTime?
+  ### Creation timestamp in UTC.
+  createdAt: DateTime
+  ### Last modification timestamp in UTC.
+  updatedAt: DateTime
+
+indexes:
+  todo_user_id_idx:
+    fields: userId
+  todo_user_completed_idx:
+    fields: userId, isCompleted

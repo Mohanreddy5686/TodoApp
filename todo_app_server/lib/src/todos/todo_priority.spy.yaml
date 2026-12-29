@@ -1,0 +1,7 @@
+### Priority level for a todo item.
+enum: TodoPriority
+serialized: byName
+values:
+  - low
+  - medium
+  - high
