@@ -26,7 +26,7 @@ webServer:
   publicHost: localhost
   publicPort: 8082
   publicScheme: http
-
+  httpAdapter: io
 # This is the database setup for your server.
 database:
   host: localhost
@@ -52,6 +52,7 @@ sessionLogs:
   persistentEnabled: true
   consoleEnabled: true
   consoleLogFormat: text # Defaults to "json", options are "text" or "json"
+
 
 #futureCall:
 #  enabled: true # Defaults to true, set to false to disable scheduling and running future calls
